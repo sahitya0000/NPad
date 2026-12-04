@@ -194,8 +194,8 @@ importers:
         specifier: ^2.5.6
         version: 2.5.6
       '@vscode/deviceid':
-        specifier: ^0.1.1
-        version: 0.1.5
+        specifier: ^0.1.6
+        version: 0.1.6
       '@vscode/diff':
         specifier: 0.0.2-122
         version: 0.0.2-122
@@ -1174,8 +1174,8 @@ packages:
   '@vscode/codicons@0.0.46-49':
     resolution: {integrity: sha512-0McyVlyRjenut3PBwULxuaC5YoKPF8qkNHf9DhS6UOXUmLr31Ga6vECnNx70SSIZnI4ULLOEktcIkRqiwFvkbg==}
 
-  '@vscode/deviceid@0.1.5':
-    resolution: {integrity: sha1-ven4iNvP0fzpoBcj+qJ1LUh58pw=}
+  '@vscode/deviceid@0.1.6':
+    resolution: {integrity: sha512-ZMIy68aPkDnQwHiu1HRMZZF9c1Bt9ZI85z/LIoxcBuDF0HgSmy3g8wrFhRvjMjzIIBGLRuT0nugVljNCGStAWw==}
 
   '@vscode/diff@0.0.2-0':
     resolution: {integrity: sha1-mY8Y8ghaRK2I6lvvS55FkTaTYIU=}
@@ -1878,7 +1878,7 @@ packages:
     resolution: {integrity: sha1-a+Dem+mYzhavivwkSXue6bfM2a0=}
 
   fs-extra@11.2.0:
-    resolution: {integrity: sha1-5w4X361kIyKH0BkpOZ4Op8hrDls=}
+    resolution: {integrity: sha512-PmDi3uwK5nFuXh7XDTlVnS17xJS7vW36is2+w3xcv8SVxiB4NyATf4ctkVY5bkSjX0Y4nbvZCq1/EjtEyr9ktw==}
     engines: {node: '>=14.14'}
 
   fs.realpath@1.0.0:
@@ -1911,7 +1911,7 @@ packages:
     engines: {node: '>= 0.4'}
 
   graceful-fs@4.2.11:
-    resolution: {integrity: sha1-QYPk6L8Iu24Fu7L30uDI9xLKQOM=}
+    resolution: {integrity: sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==}
 
   hachure-fill@0.5.2:
     resolution: {integrity: sha1-0ZvEzIdQpZYrR/sTAFV6hfz5NMw=}
@@ -2072,7 +2072,7 @@ packages:
     resolution: {integrity: sha1-Mf8/TCuXk/icZyEmJ8UcY5T4jnY=}
 
   jsonfile@6.1.0:
-    resolution: {integrity: sha1-vFWyY0eTxnnsZAMJTrE2mKbsCq4=}
+    resolution: {integrity: sha512-5dgndWOriYSm5cnYaJNhalLNDKOqFwyDB/rr1E9ZsGciGvKPs8R2xYGCacuf3z6K1YKDz182fd+fY3cn3pMqXQ==}
 
   katex@0.16.21:
     resolution: {integrity: sha1-j2PGWekxshATlpHyzHuzUWa3kqM=}
@@ -2306,7 +2306,7 @@ packages:
     engines: {node: ^18 || ^20 || >= 21}
 
   node-gyp-build@4.8.1:
-    resolution: {integrity: sha1-l2062QXnG3YIb08LDTY3/nm2zaU=}
+    resolution: {integrity: sha512-OSs33Z9yWr148JZcbZd5WiAXhh/n9z8TxQcdMhIOlpN9AhWpLfvVFO73+m77bBABQMaY9XSvIa+qk0jlI7Gcaw==}
     hasBin: true
 
   node-gyp@13.1.0:
@@ -2613,7 +2613,7 @@ packages:
     engines: {node: '>=22.19.0'}
 
   universalify@2.0.1:
-    resolution: {integrity: sha1-Fo78IYCWTmOG0GHglN9hr+I5sY0=}
+    resolution: {integrity: sha512-gptHNQghINnc/vTGIk0SOFGFNXw7JVrlRUtConJRlvaw6DuX0wO5Jeko9sWrMBhh+PsYAZ7oXAiOnf/UKogyiw==}
     engines: {node: '>= 10.0.0'}
 
   use-sync-external-store@1.6.0:
@@ -2633,7 +2633,7 @@ packages:
     hasBin: true
 
   uuid@14.0.0:
-    resolution: {integrity: sha1-CviDIgFj0mT/4MCE9riom5Zmlm0=}
+    resolution: {integrity: sha512-Qo+uWgilfSmAhXCMav1uYFynlQO7fMFiMVZsQqZRMIXp0O7rR7qjkj+cPvBHLgBqi960QCoo/PH2/6ZtVqKvrg==}
     hasBin: true
 
   uuid@3.4.0:
@@ -3421,9 +3421,10 @@ snapshots:
 
   '@vscode/codicons@0.0.46-49': {}
 
-  '@vscode/deviceid@0.1.5':
+  '@vscode/deviceid@0.1.6':
     dependencies:
       fs-extra: 11.2.0
+      node-gyp-build: 4.8.1
       uuid: 14.0.0
 
   '@vscode/diff@0.0.2-0': {}
