@@ -263,8 +263,8 @@ importers:
         specifier: 0.9.0
         version: 0.9.0
       native-keymap:
-        specifier: ^3.3.5
-        version: 3.3.9
+        specifier: ^3.4.0
+        version: 3.4.0
       nspell:
         specifier: ^2.1.5
         version: 2.1.5
@@ -2284,8 +2284,8 @@ packages:
   native-is-elevated@0.9.0:
     resolution: {integrity: sha1-/wSi4JzyYr/qmMkP/UqYwGgifDc=}
 
-  native-keymap@3.3.9:
-    resolution: {integrity: sha1-6LYOHC6cX2h0i8tUMFBBq78+VmI=}
+  native-keymap@3.4.0:
+    resolution: {integrity: sha512-xSC6Pyzmjn534oh17R+VyAdK5D/ceM04K36PfHbgRT8ClwiRjHGCbGAjqBpetR4BXZ7NyUMFu/l4njWCNuFUTg==}
 
   next-tick@1.1.0:
     resolution: {integrity: sha1-GDbuMK1W1n7ygbIr0Zn3CUSbNes=}
@@ -4729,7 +4729,7 @@ snapshots:
 
   native-is-elevated@0.9.0: {}
 
-  native-keymap@3.3.9: {}
+  native-keymap@3.4.0: {}
 
   next-tick@1.1.0: {}
 
