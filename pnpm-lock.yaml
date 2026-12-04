@@ -287,8 +287,8 @@ importers:
         specifier: ^9.3.2
         version: 9.3.2
       ws:
-        specifier: ^8.23.0
-        version: 8.23.0
+        specifier: ^8.23.1
+        version: 8.23.1
       yauzl:
         specifier: ^3.3.1
         version: 3.3.1
@@ -1425,7 +1425,7 @@ packages:
     engines: {node: '>=18'}
 
   chrome-remote-interface@0.33.0:
-    resolution: {integrity: sha1-kUC1YS7lzcOSEs0CltO2HqiBxHo=}
+    resolution: {integrity: sha512-tv/SgeBfShXk43fwFpQ9wnS7mOCPzETnzDXTNxCb6TqKOiOeIfbrJz+2NAp8GmzwizpKa058wnU1Te7apONaYg==}
     hasBin: true
 
   chromium-pickle-js@0.2.0:
@@ -2722,8 +2722,8 @@ packages:
       utf-8-validate:
         optional: true
 
-  ws@8.23.0:
-    resolution: {integrity: sha512-wCkmX8QMOrKjgO8HW2WyDbTSGeqkocxgDzS9iR79rEAexty6/2qzilx3Ag8Tqf9ykop3irLKle0MtVn5qjVnoQ==}
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -3441,7 +3441,7 @@ snapshots:
   '@vscode/hubrpc@0.0.2-20(zod@4.6.7)':
     dependencies:
       '@hpke/core': 1.9.0
-      ws: 8.23.0
+      ws: 8.23.1
       zod: 4.6.7
     transitivePeerDependencies:
       - bufferutil
@@ -3450,7 +3450,7 @@ snapshots:
   '@vscode/hubrpc@0.0.2-54':
     dependencies:
       '@hpke/core': 1.9.0
-      ws: 8.23.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -3458,7 +3458,7 @@ snapshots:
   '@vscode/hubrpc@0.0.2-54(zod@4.6.7)':
     dependencies:
       '@hpke/core': 1.9.0
-      ws: 8.23.0
+      ws: 8.23.1
       zod: 4.6.7
     transitivePeerDependencies:
       - bufferutil
@@ -5151,7 +5151,7 @@ snapshots:
 
   ws@7.5.11: {}
 
-  ws@8.23.0: {}
+  ws@8.23.1: {}
 
   wsl-utils@1.0.1:
     dependencies:
