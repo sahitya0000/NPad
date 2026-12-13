@@ -1490,10 +1490,10 @@ packages:
     engines: {node: '>= 8'}
 
   css-select@5.1.0:
-    resolution: {integrity: sha1-uOvWVUw2N8zHZoiAStP2pv2uqKY=}
+    resolution: {integrity: sha512-nwoRF1rvRRnnCqqY7updORDsuqKzqYJ28+oSMaJMMgOauh3fvwHqMS7EZpIPqK8GL+g9mKxF1vP/ZjSeNjEVHg==}
 
   css-select@6.0.0:
-    resolution: {integrity: sha1-fmPwmIGtEYCECRBI7VQ3htrZZkQ=}
+    resolution: {integrity: sha512-rZZVSLle8v0+EY8QAkDWrKhpgt6SA5OtHsgBnsj6ZaLb5dmDVOWUDtQitd9ydxxvEjhewNudS6eTVU7uOyzvXw==}
 
   css-tree@2.2.1:
     resolution: {integrity: sha1-NhFdOC1gr9Jx43f5xfZ9Ar1IwDI=}
@@ -1503,12 +1503,12 @@ packages:
     resolution: {integrity: sha1-hsrHARVhJysw5rHgQrps4EeqdRg=}
     engines: {node: ^10 || ^12.20.0 || ^14.13.0 || >=15.0.0}
 
-  css-what@6.1.0:
-    resolution: {integrity: sha1-+17/z3bx3eosgb36pN5E55uscPQ=}
+  css-what@6.2.2:
+    resolution: {integrity: sha512-u/O3vwbptzhMs3L1fQE82ZSLHQQfto5gyZzwteVIEyeaY5Fc7R4dapF/BvRoSYFeqfBk4m0V1Vafq5Pjv25wvA==}
     engines: {node: '>= 6'}
 
   css-what@7.0.0:
-    resolution: {integrity: sha1-V5b769Q1cdc8YLoN16bnXdDSL+Q=}
+    resolution: {integrity: sha512-wD5oz5xibMOPHzy13CyGmogB3phdvcDaB5t0W/Nr5Z2O/agcB8YwOz6e2Lsp10pNDzBoDO9nVa3RGs/2BttpHQ==}
     engines: {node: '>= 6'}
 
   csso@5.0.5:
@@ -2315,7 +2315,7 @@ packages:
     hasBin: true
 
   node-html-parser@6.1.13:
-    resolution: {integrity: sha1-od95m4PfXGdD/NknQLoUaCCDt+Q=}
+    resolution: {integrity: sha512-qIsTMOY4C/dAa5Q5vsobRpOOvPfC4pB61UVW2uSwZNUp0QU/jCekTal1vMmbO0DgdHeLUJpv/ARmDqErVxA3Sg==}
 
   nopt@10.0.1:
     resolution: {integrity: sha1-LVO/2lBLMcRHlnZIul6hpE5ZTQU=}
@@ -2542,7 +2542,7 @@ packages:
     engines: {node: '>= 8.0'}
 
   svgo@4.1.0:
-    resolution: {integrity: sha1-yXfraWQO8jKl6CNqWjJ+2MnVKFM=}
+    resolution: {integrity: sha512-bkxnTg1kSU0guhIBmibA6UUhrQmPVA1XsQLN+ylCd+UWzbnLkySOcXpyk1mrl05f+pcaCx2eHb+sp6BgMZWX+Q==}
     engines: {node: '>=16'}
     hasBin: true
 
@@ -2670,11 +2670,11 @@ packages:
     hasBin: true
 
   vscode-markdown-languageserver@0.5.0:
-    resolution: {integrity: sha1-T+3lbeATP2ZEY4po+YwOQdrfu+A=}
+    resolution: {integrity: sha512-V4y0kJW766d+KyYSKdMJa/tMZ3qXVH6caFK2IGZr/M4jQQkDjk8hc4J7G5pnL3RTQrgCtsxo9RIf31gU5pj+jQ==}
     engines: {node: '>=22'}
 
   vscode-markdown-languageservice@0.5.0:
-    resolution: {integrity: sha1-xbLLE2uVmgfy/J45NdwJFJn4hAU=}
+    resolution: {integrity: sha512-+DDXukKWtIHvJtj6tXeLqj8iREnylDQw4yRjY3ldv2J66/oiKRJyLLUy4YhMhfBm9Edjci6VhOSpE84AU3ZFXA==}
     engines: {node: '>=22'}
 
   vscode-oniguruma@1.7.0:
@@ -3793,7 +3793,7 @@ snapshots:
   css-select@5.1.0:
     dependencies:
       boolbase: 1.0.0
-      css-what: 6.1.0
+      css-what: 6.2.2
       domhandler: 5.0.3
       domutils: 3.0.1
       nth-check: 2.1.1
@@ -3816,7 +3816,7 @@ snapshots:
       mdn-data: 2.27.1
       source-map-js: 1.2.4
 
-  css-what@6.1.0: {}
+  css-what@6.2.2: {}
 
   css-what@7.0.0: {}
 
