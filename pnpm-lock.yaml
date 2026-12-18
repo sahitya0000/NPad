@@ -1956,7 +1956,7 @@ packages:
     engines: {node: '>= 14'}
 
   https-proxy-agent@9.1.0:
-    resolution: {integrity: sha1-qfYPebwVeMN7Fm3X9Ytry1xX5Es=}
+    resolution: {integrity: sha512-ag87y7cJJ9/3+GxFr8Oy4O5faDsGRGnBGsJj/YjOSsSx/5eadKLYTMPlzuR6obgoCDDm0abAAZitXXQkMOPSpA==}
     engines: {node: '>= 20'}
 
   iconv-lite@0.6.3:
@@ -2083,7 +2083,7 @@ packages:
     hasBin: true
 
   kerberos@2.1.1:
-    resolution: {integrity: sha1-Fw/GTRoj6MbWric20BGJ4qHb4Pc=}
+    resolution: {integrity: sha512-414s1G/qgK2T60cXnZsHbtRj8Ynjg0DBlQWeY99tkyqQ2e8vGgFHvxRdvjTlLHg/SxBA0zLQcGE6Pk6Dfq/BCA==}
     engines: {node: '>=12.9.0'}
 
   khroma@2.1.0:
@@ -2103,10 +2103,6 @@ packages:
 
   lodash.throttle@4.1.1:
     resolution: {integrity: sha1-wj6RtxAkKscMN/HhzaknTMOb8vQ=}
-
-  lru-cache@6.0.0:
-    resolution: {integrity: sha1-bW/mVw69lqr5D8rR2vo7JWbbOpQ=}
-    engines: {node: '>=10'}
 
   markdown-it@14.3.3:
     resolution: {integrity: sha512-L//tDAkjTjJCU6pBUSBTgs3Kg4InVaZuUZog/b6V12UKhcDQ7S78877ibbCanRExwPuYP1CZD7Gd2dxSy1GXRg==}
@@ -2291,7 +2287,7 @@ packages:
     resolution: {integrity: sha1-GDbuMK1W1n7ygbIr0Zn3CUSbNes=}
 
   node-abi@3.8.0:
-    resolution: {integrity: sha1-Z5lX3I56pHsKAlidv95Pd7KcyzI=}
+    resolution: {integrity: sha512-tzua9qWWi7iW4I42vUPKM+SfaF0vQSLAm4yO5J83mSwB7GeoWrDKC/K+8YCnYNwqP5duwazbw2X9l4m8SC2cUw==}
     engines: {node: '>=10'}
 
   node-addon-api@7.1.0:
@@ -2385,7 +2381,7 @@ packages:
     engines: {node: '>=20'}
 
   prebuild-install@7.1.2:
-    resolution: {integrity: sha1-pf2ZhvWmJR+8R+Hlxl3nHmjAoFY=}
+    resolution: {integrity: sha512-UnNke3IQb6sgarcZIDU3gbMeTp/9SSU1DAIkil7PrqG1vZlBtY5msYccSKSHDqa3hNg436IXK+SNImReuA1wEQ==}
     engines: {node: '>=10'}
     deprecated: No longer maintained. Please contact the author of the relevant native addon; alternatives are available.
     hasBin: true
@@ -2399,7 +2395,7 @@ packages:
     engines: {node: '>=0.4.0'}
 
   proxy-agent-negotiate@1.1.0:
-    resolution: {integrity: sha1-3n03rt6dcedDRhJdb0hPrICSthU=}
+    resolution: {integrity: sha512-N8IBcM3UgCVzz2L2Lqv8DVntDnnC8/hiV4nEDUPkqq72TPUgYWjQc+bdZlBPZK9LzPAvOY//gAt0S0DApoOXWQ==}
     engines: {node: '>= 20'}
     peerDependencies:
       kerberos: ^2.0.0
@@ -2480,13 +2476,8 @@ packages:
   scheduler@0.27.0:
     resolution: {integrity: sha1-DE74LWfR5cHjWej8dtOofwRf5b0=}
 
-  semver@7.5.4:
-    resolution: {integrity: sha1-SDmG7E7TjhxsSMNIlKkYLb/2im4=}
-    engines: {node: '>=10'}
-    hasBin: true
-
-  semver@7.8.5:
-    resolution: {integrity: sha1-ObZGA33VDBT7RR5+TKxY7YuGP2k=}
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -2650,7 +2641,7 @@ packages:
     engines: {node: '>=14.0.0'}
 
   vscode-languageclient@9.0.1:
-    resolution: {integrity: sha1-zf4gJncmyNTbg53B6dGBbhKW6FQ=}
+    resolution: {integrity: sha512-JZiimVdvimEuHh5olxhxkht09m3JzUGwggb5eRUkzzJhZ2KjCN0nh55VfiED9oez9DyF8/fz1g1iBV3h+0Z2EA==}
     engines: {vscode: ^1.82.0}
 
   vscode-languageserver-protocol@3.17.5:
@@ -2743,9 +2734,6 @@ packages:
     engines: {node: '>=0.10.32'}
     deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
 
-  yallist@4.0.0:
-    resolution: {integrity: sha1-m7knkNnA7/7GO+c1GeEaNQGaOnI=}
-
   yallist@5.0.0:
     resolution: {integrity: sha1-AOLeRDY57Q14/YfeDSdGn7z/tTM=}
     engines: {node: '>=18'}
@@ -2782,7 +2770,7 @@ snapshots:
       env-paths: 3.0.0
       graceful-fs: 4.2.11
       progress: 2.0.3
-      semver: 7.8.5
+      semver: 7.8.6
       sumchecker: 3.0.1
     optionalDependencies:
       undici: 7.30.1
@@ -4426,10 +4414,6 @@ snapshots:
 
   lodash.throttle@4.1.1: {}
 
-  lru-cache@6.0.0:
-    dependencies:
-      yallist: 4.0.0
-
   markdown-it@14.3.3:
     dependencies:
       argparse: 2.0.1
@@ -4735,7 +4719,7 @@ snapshots:
 
   node-abi@3.8.0:
     dependencies:
-      semver: 7.8.5
+      semver: 7.8.6
 
   node-addon-api@7.1.0: {}
 
@@ -4752,7 +4736,7 @@ snapshots:
       graceful-fs: 4.2.11
       nopt: 10.0.1
       proc-log: 7.0.0
-      semver: 7.8.5
+      semver: 7.8.6
       tar: 7.5.22
       tinyglobby: 0.2.17
       undici: 8.12.3
@@ -4929,11 +4913,7 @@ snapshots:
 
   scheduler@0.27.0: {}
 
-  semver@7.5.4:
-    dependencies:
-      lru-cache: 6.0.0
-
-  semver@7.8.5: {}
+  semver@7.8.6: {}
 
   shebang-command@2.0.0:
     dependencies:
@@ -5081,7 +5061,7 @@ snapshots:
   vscode-languageclient@9.0.1:
     dependencies:
       minimatch: 5.1.9
-      semver: 7.5.4
+      semver: 7.8.6
       vscode-languageserver-protocol: 3.17.5
 
   vscode-languageserver-protocol@3.17.5:
@@ -5159,8 +5139,6 @@ snapshots:
       powershell-utils: 0.2.1
 
   yaeti@0.0.6: {}
-
-  yallist@4.0.0: {}
 
   yallist@5.0.0: {}
 
