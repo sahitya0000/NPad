@@ -83,7 +83,7 @@
 		"yazl": "^2.4.3"
 	},
 	"devDependencies": {
-		"@electron/get": "^5.1.0",
+		"@electron/get": "^5.1.1",
 		"@types/node": "24.x",
 		"@types/nspell": "^2.1.6",
 		"@vscode/codicons": "^0.0.46-49",
@@ -91,7 +91,7 @@
 		"esbuild": "0.28.2",
 		"extract-zip": "^2.0.1",
 		"innosetup": "^6.4.1",
-		"node-gyp": "^13.1.0",
+		"node-gyp": "^13.2.0",
 		"rcedit": "^5.0.2",
 		"source-map": "0.6.1",
 		"svgo": "4.1.0",
