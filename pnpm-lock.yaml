@@ -371,8 +371,8 @@ importers:
         specifier: ^11.8.0
         version: 11.8.0
       katex:
-        specifier: ^0.16.33
-        version: 0.16.47
+        specifier: ^0.18.2
+        version: 0.18.10
       markdown-it:
         specifier: ^14.3.3
         version: 14.3.3
@@ -1210,10 +1210,10 @@ packages:
     resolution: {integrity: sha512-m2mkimOsOgHPMjxNKH1Hf4Q2jz+b9jGqS0nTmCEYZT0bhb13Na5t/wQWABjQMZ6+DkB4pdSBdNvW4hYLKo0lfw==}
 
   '@vscode/markdown-it-katex@1.1.1':
-    resolution: {integrity: sha1-hbiE35i5o3cWhFFmDPler55wqu4=}
+    resolution: {integrity: sha512-3KTlbsRBPJQLE2YmLL7K6nunTlU+W9T5+FjfNdWuIUKgxSS6HWLQHaO3L4MkJi7z7MpIPpY+g4N+cWNBPE/MSA==}
 
   '@vscode/markdown-it-katex@1.1.2':
-    resolution: {integrity: sha1-bsNVxeyC0BnxOlEeI2NSU4TJEVU=}
+    resolution: {integrity: sha512-+4IIv5PgrmhKvW/3LpkpkGg257OViEhXkOOgCyj5KMsjsOfnRXkni8XAuuF9Ui5p3B8WnUovlDXAQNb8RJ/RaQ==}
 
   '@vscode/observables@0.1.1-0':
     resolution: {integrity: sha1-0/A0HEbIOVxMtR97dzHmlNYL9Bg=}
@@ -1453,6 +1453,10 @@ packages:
   commander@11.1.0:
     resolution: {integrity: sha1-Yv3OdgBqaOXBqzMU3JLoAOuD2QY=}
     engines: {node: '>=16'}
+
+  commander@15.1.0:
+    resolution: {integrity: sha512-cgnQ88TRrWcC7pVq46RzJVRMktu3W2RcbnoidnfBsl1bmDCBwJS/udcIZpKoCrbAYYaCqsz1yZCVIgbIaU3ddQ==}
+    engines: {node: '>=22.12.0'}
 
   commander@2.11.0:
     resolution: {integrity: sha1-FXFS/R56bI2YpbcVzzdt+SgARWM=}
@@ -2082,6 +2086,10 @@ packages:
     resolution: {integrity: sha1-ChOkLC3rT3TmHxYtRAuRZaVIAw8=}
     hasBin: true
 
+  katex@0.18.10:
+    resolution: {integrity: sha512-/B6p9eY9DX7aHBfpkHdpirDTZ5QH9xTwL9y837PWuzuv41O5jFdqNQwVQEQsimY0/iVNkwBY4+4hMfhQ7d4Dbw==}
+    hasBin: true
+
   kerberos@2.1.1:
     resolution: {integrity: sha1-Fw/GTRoj6MbWric20BGJ4qHb4Pc=}
     engines: {node: '>=12.9.0'}
@@ -2166,7 +2174,7 @@ packages:
     resolution: {integrity: sha1-PhM3arld16XP0OKVYN/pmWV7PFs=}
 
   micromark-extension-math@3.1.0:
-    resolution: {integrity: sha1-xC7jsd1amgNYToPdjwjj3lECEsE=}
+    resolution: {integrity: sha512-lvEqd+fHjATVs+2v/8kg9i5Q0AP2k85H0WUOwpIVvUML8BapsMvh1XAogmQjOCsLpoKRCVQqEkQBB3NhVBcsOg==}
 
   micromark-factory-destination@2.0.1:
     resolution: {integrity: sha1-j++OD3CB8EdPvdkt61DJkKAmRjk=}
@@ -3758,6 +3766,8 @@ snapshots:
 
   commander@11.1.0: {}
 
+  commander@15.1.0: {}
+
   commander@2.11.0: {}
 
   commander@5.1.0: {}
@@ -4405,6 +4415,10 @@ snapshots:
   katex@0.16.47:
     dependencies:
       commander: 8.3.0
+
+  katex@0.18.10:
+    dependencies:
+      commander: 15.1.0
 
   kerberos@2.1.1:
     dependencies:
